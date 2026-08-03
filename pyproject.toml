@@ -1,0 +1,7 @@
+[project]
+name = "awesome-data-skills"
+version = "0.1.0"
+description = "Human- and AI-readable skills for working with online data repositories"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []

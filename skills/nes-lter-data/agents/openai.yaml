@@ -1,0 +1,4 @@
+interface:
+  display_name: "NES-LTER Data"
+  short_description: "Query NES-LTER ocean data directly"
+  default_prompt: "Use $nes-lter-data to query and cite NES-LTER oceanographic data."
